@@ -1,66 +1,65 @@
-# Curso Técnico em Análise e Desenvolvimento de Sistemas (ADS)
+# Technical Degree in Systems Analysis and Development (ADS)
 
-Este repositório reúne projetos e estudos desenvolvidos ao longo do **Curso Técnico em Análise e Desenvolvimento de Sistemas (ADS)**, realizado de forma integrada ao **Ensino Médio no SESI**, em **parceria com o SENAI**, com duração de **3 anos**.
+This repository gathers projects and coursework developed throughout my **Technical Degree in Systems Analysis and Development (ADS)**, completed as a program integrated with **High School at SESI**, in **partnership with SENAI**, lasting **3 years**.
 
-O curso teve foco na formação técnica em desenvolvimento de software, lógica de programação e fundamentos de tecnologia, unindo teoria e prática por meio de projetos aplicados.
+The program focused on technical training in software development, programming logic, and technology fundamentals, combining theory and practice through hands-on applied projects.
 
 ---
 
-## Conteúdos e Tecnologias Estudadas
+## Topics and Technologies Covered
 
-Durante o curso, foram trabalhados os seguintes temas e tecnologias:
+During the program, the following subjects and technologies were studied:
 
-- **Linguagens de Programação**
+- **Programming Languages**
   - C
   - Java
   - JavaScript
 
-- **Desenvolvimento Web**
+- **Web Development**
   - HTML
   - CSS
   - JavaScript
 
-- **Banco de Dados**
+- **Databases**
   - SQL
-  - Modelagem de dados
-  - Consultas e manipulação de dados
+  - Data Modeling
+  - Data Querying and Manipulation
 
-- **Versionamento e Ferramentas**
+- **Version Control and Tools**
   - Git
   - GitHub
   - Git Bash
 
-- **Fundamentos de Tecnologia**
-  - Elétrica básica
-  - Hardware
-  - Redes de computadores
-  - Lógica de programação
-  - Estruturas de dados básicas
+- **Technology Fundamentals**
+  - Basic Electricity
+  - Computer Hardware
+  - Computer Networks
+  - Programming Logic
+  - Basic Data Structures
 
 ---
 
-##  Sobre este Repositório
+## About This Repository
 
-Este repositório foi criado para **organizar e preservar projetos desenvolvidos durante o curso**, principalmente projetos voltados para **desenvolvimento web**, incluindo:
+This repository was created to **organize and preserve projects developed during the course**, primarily focused on **web development**, including:
 
-- Exercícios práticos
-- Projetos acadêmicos
-- Aplicações web
-- Estudos de lógica e programação
+- Practical exercises
+- Academic projects
+- Web applications
+- Programming logic and coding studies
 
-O objetivo é manter um **histórico de aprendizado**, demonstrando evolução técnica e organização de código.
-
----
-
-##  Objetivo
-
-- Consolidar conhecimentos adquiridos ao longo do curso
-- Manter um portfólio técnico organizado
-- Servir como referência para estudos futuros e oportunidades profissionais
+The goal is to maintain a **learning log**, demonstrating technical growth and code organization.
 
 ---
 
-##  Observação
+## Objectives
 
-Os projetos aqui presentes representam o contexto acadêmico e o nível de aprendizado correspondente a cada etapa do curso, refletindo a evolução gradual das habilidades técnicas.
+- Consolidate knowledge acquired throughout the program
+- Maintain an organized technical portfolio
+- Serve as a reference for future studies and career opportunities
 
+---
+
+## Note
+
+The projects included here reflect the academic context and learning stage of each phase of the course, illustrating a progressive evolution of technical skills.
